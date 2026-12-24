@@ -6,90 +6,90 @@
     @keyframes row12{from{transform:translateX(0px)}to{transform:translateX(-1512.6px)}}
 @keyframes row62{from{transform:translateX(-1335px)}to{transform:translateX(0px)}}</style>
 <g mask="url(#fadeEdges)"><g style="animation:row12 58.2s linear infinite"><g transform="translate(0,12)">
-      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
-      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(126,12)">
-      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
-      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(222.4,12)">
       <rect width="71.6" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#e34f26"/>
-      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(304,12)">
+      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(81.6,12)">
+      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
+      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(207.6,12)">
+      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
+      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(304,12)">
       <rect width="64.2" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#1572b6"/>
       <text x="28" y="20.5" class="chip">CSS</text></g><g transform="translate(378.2,12)">
       <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#3178c6"/>
       <text x="28" y="20.5" class="chip">TypeScript</text></g><g transform="translate(504.2,12)">
-      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
-      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(630.2,12)">
-      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
-      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(726.6,12)">
       <rect width="71.6" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#e34f26"/>
-      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(808.2,12)">
+      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(585.8,12)">
+      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
+      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(711.8,12)">
+      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
+      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(808.2,12)">
       <rect width="64.2" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#1572b6"/>
       <text x="28" y="20.5" class="chip">CSS</text></g><g transform="translate(882.4,12)">
       <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#3178c6"/>
       <text x="28" y="20.5" class="chip">TypeScript</text></g><g transform="translate(1008.4,12)">
-      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
-      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(1134.4,12)">
-      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
-      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(1230.8,12)">
       <rect width="71.6" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#e34f26"/>
-      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(1312.4,12)">
+      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(1090,12)">
+      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
+      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(1216,12)">
+      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
+      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(1312.4,12)">
       <rect width="64.2" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#1572b6"/>
       <text x="28" y="20.5" class="chip">CSS</text></g><g transform="translate(1386.6,12)">
       <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#3178c6"/>
       <text x="28" y="20.5" class="chip">TypeScript</text></g><g transform="translate(1512.6,12)">
-      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
-      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(1638.6,12)">
-      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
-      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(1735,12)">
       <rect width="71.6" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#e34f26"/>
-      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(1816.6,12)">
+      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(1594.2,12)">
+      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
+      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(1720.2,12)">
+      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
+      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(1816.6,12)">
       <rect width="64.2" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#1572b6"/>
       <text x="28" y="20.5" class="chip">CSS</text></g><g transform="translate(1890.8,12)">
       <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#3178c6"/>
       <text x="28" y="20.5" class="chip">TypeScript</text></g><g transform="translate(2016.8,12)">
-      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
-      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(2142.8,12)">
-      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
-      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(2239.2,12)">
       <rect width="71.6" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#e34f26"/>
-      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(2320.8,12)">
+      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(2098.4,12)">
+      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
+      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(2224.4,12)">
+      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
+      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(2320.8,12)">
       <rect width="64.2" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#1572b6"/>
       <text x="28" y="20.5" class="chip">CSS</text></g><g transform="translate(2395,12)">
       <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#3178c6"/>
       <text x="28" y="20.5" class="chip">TypeScript</text></g><g transform="translate(2521,12)">
-      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
-      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(2647,12)">
-      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
-      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
-      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(2743.4,12)">
       <rect width="71.6" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#e34f26"/>
-      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(2825,12)">
+      <text x="28" y="20.5" class="chip">HTML</text></g><g transform="translate(2602.6,12)">
+      <rect width="116" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#f7df1e"/>
+      <text x="28" y="20.5" class="chip">JavaScript</text></g><g transform="translate(2728.6,12)">
+      <rect width="86.4" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+      <circle cx="17" cy="16" r="4.5" fill="#3776ab"/>
+      <text x="28" y="20.5" class="chip">Python</text></g><g transform="translate(2825,12)">
       <rect width="64.2" height="32" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
       <circle cx="17" cy="16" r="4.5" fill="#1572b6"/>
       <text x="28" y="20.5" class="chip">CSS</text></g><g transform="translate(2899.2,12)">
